@@ -3,5 +3,12 @@
 ## Installation Guides
 
 * Project setup
-* ECS setup
+* Simulation setup
 * Multiplayer setup
+
+## Dirt Documentation
+
+* Dirt Unity framework
+* Mud framework
+* Simulation (ECS)
+* Network
